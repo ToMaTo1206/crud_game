@@ -1,0 +1,32 @@
+{
+    "name": "deno0021/sae2-01",
+    "description": "Développement d'une application pour la sae2-01",
+    "type": "project",
+    "license": "WTFPL",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Thomas Denoyelle",
+            "email": "thomas.denoyelle@etudiant.univ-reims.fr"
+        }
+    ],
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.75"
+    },
+
+    "require": {
+        "ext-pdo": "*",
+      "ext-cassandra": "*"
+    },
+    "scripts": {
+        "start:linux": "bin/run-server.sh",
+        "start": "@start:linux",
+        "test:cs": "php vendor/bin/php-cs-fixer fix --dry-run --diff .",
+        "fix:cs": "php vendor/bin/php-cs-fixer fix ."
+    }
+
+}

@@ -1,0 +1,339 @@
+html,body{
+    margin: 0;
+    height: 99%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: #111827;
+    color: #fff4e5;
+
+}
+
+a{
+    color: #fff4e5;
+}
+
+.content{
+    overflow: scroll;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+}
+
+.menu{
+    justify-content: space-around;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+
+.header{
+    position: sticky;
+    top: 0;
+}
+
+.header, .footer, .content{
+    align-self: stretch;
+}
+
+.header,.footer{
+    display: flex;
+    justify-content: center;
+}
+
+a, .header, .footer, .content{
+    border-radius: 2px;
+    border-style: solid;
+    border-width: 2px;
+    padding: 5px;
+    margin: 2px;
+    text-decoration: none;
+}
+
+.footer{
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    bottom: 0;
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+}
+
+
+h1{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 10px;
+    font-family: "Pacifico";
+
+}
+
+.genre{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: scroll;
+    width: 100%;
+    flex-wrap: wrap;
+    font-family: "Roboto";
+}
+
+.category{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+    font-family: "Roboto";
+}
+
+
+
+.game{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    font-family: "Roboto";
+    flex-wrap: wrap;
+
+}
+
+
+
+.game:nth-child(odd){
+    display: flex;
+    flex-direction: row;
+}
+.game:nth-child(even){
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.game_category{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.genre a{
+    padding: 15px;
+}
+
+.category a{
+    padding: 15px;
+}
+
+.game_genre{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.game__shortDescription{
+    justify-content: center;
+    align-items: center;
+}
+
+.game--name{
+    justify-content: center;
+    align-items: center;
+}
+
+.game__all{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.game__os__annee{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    width: 100%;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    font-family: "Roboto";
+}
+.game__annee{
+    justify-content: center;
+    align-content: center;
+}
+
+.game_desc{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    font-family: "Roboto";
+
+}
+.game__price__note{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    flex: 1;
+}
+
+.game__os{
+    display: flex;
+}
+
+.game__dev{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border: 2px solid #000000;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: "Roboto";
+}
+
+.game__poster{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+.liens{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    font-family: "Roboto";
+
+}
+.listGenres{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.listCategories{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.game__note{
+    border: 2px solid #000000;
+    padding: 10px;
+    border-radius: 10px;
+}
+.game__price{
+    border: 2px solid #000000;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.shortDescription{
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 3;
+}
+
+@media (min-width: 900px) {
+    .genre{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        overflow: scroll;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .list{
+        flex-direction: row;
+    }
+    .gamelist{
+        flex-direction: column;
+    }
+
+    .top{
+        display: flex;
+        flex-direction: row;
+        gap: 100px;
+
+    }
+    .left{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .right{
+        flex: 1;
+        height: 100%;
+    }
+    .game_desc{
+        height: 100%;
+    }
+    .game__all{
+        gap: 100px;
+    }
+
+    .game{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+
+
+}
+
+.footer{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 10px;
+}
+
+
+a:hover{
+    background-color: rgba(198, 198, 198, 0.32);
+}
+
+.genre__name{
+    border-radius: 10px;
+}
+
+.category__name{
+    border-radius: 10px;
+}
+
+a{
+    border-radius: 6px;
+    box-shadow: 4px 1px 4px 1px #000000;
+    font-family: "Roboto";
+}
+
+
+
+.gameForm{
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.gameForm input{
+    width: 60%;
+    border: none;
+    border-radius: 8px;
+}
